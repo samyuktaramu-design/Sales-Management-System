@@ -1,0 +1,38 @@
+<!-- views/category.ejs -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/category.css">
+</head>
+<body>
+    <%- include('partials/navbar') %>
+    <div class="container">
+        <h1>Category Management</h1>
+        <input type="text" id="searchCategory" placeholder="Search Categories...">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Name</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="categoryList">
+                <!-- Categories will be loaded here dynamically -->
+            </tbody>
+        </table>
+        <div class="pagination" id="pagination">
+            <!-- Pagination buttons will be added here dynamically -->
+        </div>
+        <form id="addCategoryForm">
+            <input type="text" id="categoryName" placeholder="Enter category name" required>
+            <button type="submit">Add Category</button>
+        </form>
+    </div>
+    <script src="/js/category.js"></script>
+</body>
+</html>
